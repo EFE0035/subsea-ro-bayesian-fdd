@@ -16,7 +16,7 @@ This repository implements an **Exact AR(1) 3D Multivariate Recursive Bayesian F
 | **Northern North Sea (Norway)** | 2.035 | 61.7% | 4.81 d | $864.6k | 58.9% | $596.1k | **$1.76k** | 0.05% | **99.71%** |
 
 * **Diagnostic ROC-AUC:** `0.5224` (Univariate Flow) → `0.9592` (1-h 3D Bayes) → **`0.9994`** (6-h Exact AR(1) Recursive 3D Bayes)
-* **Temporal Persistence Stress Test:** Ignoring hourly autocorrelation with a naive i.i.d. Bayes filter inflates expected avoidable cost **1.87×** at $\phi = 0.50$ and **6.29×** ($19.25k vs. $3.06k) at $\phi = 0.85$.
+* **Temporal Persistence Stress Test:** Ignoring hourly autocorrelation with a naive i.i.d. Bayes filter inflates expected avoidable cost **1.87×** at φ = 0.50 and **6.29×** (\$19.25k vs. \$3.06k) at φ = 0.85.
 * **Online Complexity:** $O(T_{\text{obs}} d^2)$ (<10 μs per pod on standard SCADA hardware).
 
 ## Repository Contents
